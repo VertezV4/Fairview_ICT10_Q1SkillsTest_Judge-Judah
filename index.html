@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Alcohol Buying System</title>
+  <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+  <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+
+<body style="background-color: aqua; font-family: Arial, sans-serif;">
+  <h1>Alcoholic Beverages Menu</h1>
+
+  <form method="POST" action="/calculate">
+    <fieldset>
+      <legend>Select Your Drinks</legend>
+      <label><input type="checkbox" name="item" value="3"> Beer ($3)</label><br>
+      <label><input type="checkbox" name="item" value="10"> Wine ($10)</label><br>
+      <label><input type="checkbox" name="item" value="7"> Vodka ($7)</label><br>
+      <label><input type="checkbox" name="item" value="12"> Cocktail ($12)</label><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Customer Details</legend>
+      <input type="text" name="name" placeholder="Name" required><br>
+      <input type="text" name="address" placeholder="Address" required><br>
+      <input type="text" name="contact" placeholder="Contact Number" required><br>
+    </fieldset>
+
+    <button type="submit">Finish Purchase</button>
+  </form>
+</body>
+</html>
